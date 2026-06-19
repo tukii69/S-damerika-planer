@@ -1,0 +1,17 @@
+{
+  "name": "Südamerika Companion App V5",
+  "short_name": "SA Planer",
+  "description": "Finale kompakte mobile Reise-App für Südamerika: Dashboard, Route, Tageslogger, Geld, Content, Notfallkarte, Backup.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050912",
+  "theme_color": "#08111f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%2308111f'/%3E%3Ccircle cx='256' cy='256' r='160' fill='%23f1ece3'/%3E%3Cpath d='M256 98c58 79 94 142 94 184 0 52-42 94-94 94s-94-42-94-94c0-42 36-105 94-184z' fill='%23835139'/%3E%3Cpath d='M180 332h152v28H180z' fill='%23563047'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
